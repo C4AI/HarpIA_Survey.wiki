@@ -7,7 +7,7 @@ A Linux installation with Docker.
 ### Installation steps
 
 Clone or download this repository, and open a terminal in its root
-directory (which contain the README file). Follow the steps below:
+directory (which contain the _README_ file). Follow the steps below:
 
 1. Clone the repositories of HarpIA Ajax and HarpIA Interaction under *src/plugins/*
    by running `./src/plugins/clone_dev.sh`.
