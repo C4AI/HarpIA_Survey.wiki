@@ -42,7 +42,7 @@ docker build -t harpia-survey:1.0 -f containers/prod/Dockerfile .
    **replace `<ADDRESS>` with the address explained in step 4**):
 
    ```shell
-   docker run --rm -it --name harpia-survey -v '<DATADIR>':/harpia/data harpia-survey:1.0 php /harpia/src/harpia_setup.php --admin-user='harpia_admin' --www-root='<ADDRESS>'
+   docker run --rm -it --name harpia-survey -v '<DATADIR>':/harpia/data -e MOODLEREPOPATH="/var/www/html" harpia-survey:1.0 php /harpia/src/harpia_setup.php --admin-user='harpia_admin' --www-root='<ADDRESS>'
    ```
 
    When prompted, type the password of the first account that will
